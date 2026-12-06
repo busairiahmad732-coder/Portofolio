@@ -1,6 +1,6 @@
 function Footer() {
     return (
-        <footer className="bg-gray-950 px-6 py-8 text-white">
+        <footer className="bg-green-950 px-6 py-8 text-white">
             <div className="mx-auto flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
                 <div>
                     <p className="mt-2 text-sm text-gray-400">
