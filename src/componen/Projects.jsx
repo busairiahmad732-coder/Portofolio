@@ -37,11 +37,10 @@ function Projects() {
               <button
                 key={item}
                 onClick={() => setFilter(item)}
-                className={`rounded-lg px-4 py-2 text-sm font-medium transition ${
-                  filter === item
-                    ? "bg-green-800 text-white"
-                    : "bg-gray-100 text-gray-600 hover:bg-green-100"
-                }`}
+                className={`rounded-lg px-4 py-2 text-sm font-medium transition ${filter === item
+                  ? "bg-green-800 text-white"
+                  : "bg-gray-100 text-gray-600 hover:bg-green-100"
+                  }`}
               >
                 {item}
               </button>
@@ -102,6 +101,7 @@ function Projects() {
           </div>
         </div>
 
+        {/* pop up */}
         {projectAktif && (
           <div
             className="fixed inset-0 z-[60] flex items-center justify-center bg-black/60 p-4"
@@ -170,6 +170,22 @@ function Projects() {
                     {tech}
                   </span>
                 ))}
+              </div>
+
+              <div className="flex flex-col gap-3">
+                <h4 className="mt-6 font-bold text-gray-900">
+                  Repository GitHub
+                </h4>
+                <a
+                  href={projectAktif.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  
+                >
+                  <span className="bg-green-300 px-3 py-1 text-sm font-semibold rounded-lg border border-green-900 hover:bg-green-700 hover:text-white hover:ring-2 hover:ring-green-700 hover:border-white">
+                    Source Code ↗
+                  </span>
+                </a>
               </div>
 
               <button

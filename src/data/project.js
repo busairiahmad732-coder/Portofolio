@@ -33,7 +33,7 @@ export const Project = [
         ],
         gambar: "/data-siswa.png",
         unggulan: false,
-        github: "https://github.com/busairiah732-coder/data-siswa",
+        github: "https://github.com/busairiahmad732-coder/data-siswa",
         demo: "",
     },
     {
@@ -78,7 +78,7 @@ export const Project = [
     {
         nama: "Asesmen Next.js",
         kategori: "Website",
-        teknologi: ["Next.JS", ],
+        teknologi: ["Next.JS", "React JS", "Tailwind CSS"],
         deskripsi: 
         "Website iniberisi hasil pembelajarsn saya di next.js dengan",
         fitur: [
