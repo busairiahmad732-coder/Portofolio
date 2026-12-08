@@ -3,7 +3,6 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { contactSchema } from "../schema/ContactSchema";
 import emailjs from "@emailjs/browser";
-import { email } from "zod";
 
 function Contact() {
     const [status, setstatus] = useState("");
