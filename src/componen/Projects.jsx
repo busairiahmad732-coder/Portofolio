@@ -9,8 +9,7 @@ function Projects() {
   const kategori = ["Semua", "Website", "Aplikasi"];
 
   const hasilFilter = Project.filter(
-    (project) =>
-      filter === "Semua" || project.kategori === filter,
+    (project) => filter === "Semua" || project.kategori === filter,
   );
 
   return (
@@ -180,7 +179,7 @@ function Projects() {
                   href={projectAktif.github}
                   target="_blank"
                   rel="noreferrer"
-                  
+
                 >
                   <span className="bg-green-300 px-3 py-1 text-sm font-semibold rounded-lg border border-green-900 hover:bg-green-700 hover:text-white hover:ring-2 hover:ring-green-700 hover:border-white">
                     Source Code ↗

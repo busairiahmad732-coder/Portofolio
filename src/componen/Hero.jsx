@@ -1,6 +1,6 @@
 function Hero() {
     return (
-        <main id="beranda" className="flex min-hs-screen scroll-mt-20 items-center bg-gradient-to-br from-green-50 via-white to-white px-6 pb-16 pt-28">
+        <section id="beranda" className="flex min-hs-screen scroll-mt-20 items-center bg-gradient-to-br from-green-50 via-white to-white px-6 pb-16 pt-28">
             <div className="mx-auto grid w-full max-w-7xl items-center gap-12 md:gris-cols-2">
                 <div>
                     <h5 className="text-xl mb-5 inline-block rounded-full bg-green-100 px-5 py-2 text-sm font-semibold text-green-800 uppercase ">
@@ -47,7 +47,7 @@ function Hero() {
                     <div className="relative flex h-72 w-72 items-center justify-center rounded-full bg-green-100 sm:h-96 sm:w-96">
                         <div className="absolute inset-5 rounded-full border-2 border-dashed border-green-300" />
 
-                        <div className="flex h-56 w-56 items-center justify-center sm:h-72 sm:w-72 sm:text-8xl">
+                        <div className="flex h-56 w-56 items-center justify-center sm:h-70 sm:w-70 sm:text-8xl">
                             <img 
                             src="/ari.png" 
                             alt="my foto" 
@@ -66,7 +66,7 @@ function Hero() {
                     </div>
                 </div>
             </div>
-        </main>
+        </section>
     )
 }
 

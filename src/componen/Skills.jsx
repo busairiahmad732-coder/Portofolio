@@ -2,7 +2,7 @@ import { skills } from "../data/Skills"
 
 function Skill() {
     return (
-        <main id="keahlian" className="scroll-mt-20 bg-gray-50 px-6 py-24">
+        <main id="keahlian" className="bg-gray-50 px-6 py-24">
             <div className="mx-auto max-w-7xl">
                 <div className="mx-auto max-w-2xl">
                     <p className="mb-3 font-semibold uppercase tracking-widest text-green-700">
@@ -19,6 +19,7 @@ function Skill() {
                     </p>
                 </div>
 
+                {/* membuat array untuk data skill */}
                 <div className="mt-3 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                     {skills.map((skill, index) => (
                         <div

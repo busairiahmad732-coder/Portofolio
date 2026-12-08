@@ -22,6 +22,8 @@ function Navbar() {
                     >
                         AHMAD BUSAIRI
                     </a>
+
+                    {/* membuat navigasi yang tampil pada web */}
                     <div className="hidden items-center gap-3 md:flex">
                         {menu.map(([nama, link]) => (
                             <a
@@ -43,6 +45,7 @@ function Navbar() {
                     </button>
                 </div>
 
+                {/* list menu navbar pada layar mobile */}
                 {menuBuka && (
                     <div className="flex flex-col gap-4 border-t border-gray-200 bg-white px-6 py-5 md:hidden">
                         {menu.map(([nama, link]) => (
