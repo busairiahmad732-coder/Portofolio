@@ -1,6 +1,6 @@
 function ProjectCard({ project, onDetail }) {
   return (
-    <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white transition duration-500 hover:-translate-y-100 hover:shadow-lg hover:border-green-500 hover:shadow-green-500">
+    <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white transition duration-500 hover:-translate-y-1 hover:shadow-lg hover:border-green-500 hover:shadow-green-500">
       <div
         className={"flex h-52 items-center justify-center"}
       >
