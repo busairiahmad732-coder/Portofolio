@@ -6,11 +6,11 @@ import Projects from "./componen/Projects";
 import Skill from "./componen/Skills";
 import Navbar from "./componen/Navbar";
 import Footer from "./componen/Footer";
+import { Routes, Route } from "react-router-dom";
 
 function App() {
     return (
         <>
-
             <Navbar />
 
             <main>
@@ -21,6 +21,15 @@ function App() {
                 <Experience />
                 <Contact />
             </main>
+
+            {/* <Routes>
+                <Route path="/beranda" element={<Hero />} />
+                <Route path="/tentang" element={<About />} />
+                <Route path="/keahlian" element={<Skill />} />
+                <Route path="/proyek" element={<Projects />} />
+                <Route path="/pengalaman" element={<Experience />} />
+                <Route path="/kontak" element={<Contact />} />
+            </Routes> */}
 
             <Footer />
         </>

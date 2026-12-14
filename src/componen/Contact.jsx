@@ -48,7 +48,7 @@ function Contact() {
     }
 
     return (
-        <main id="kontak" className="scroll-mt-20 px-6 py-24">
+        <section id="kontak" className="scroll-mt-20 px-6 py-24">
             <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2">
                 <div>
                     <p className="mb-3 font-semibold uppercase tracking-widest text-green-700">
@@ -158,7 +158,7 @@ function Contact() {
                     </button>
                 </form>
             </div>
-        </main >
+        </section >
     )
 }
 

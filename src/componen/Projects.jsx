@@ -8,8 +8,8 @@ function Projects() {
 
   const kategori = ["Semua", "Website", "Aplikasi"];
 
-  const hasilFilter = Project.filter(
-    (project) => filter === "Semua" || project.kategori === filter,
+  const hasilFilter = Project.filter((project) => 
+    filter === "Semua" || project.kategori === filter,
   );
 
   return (

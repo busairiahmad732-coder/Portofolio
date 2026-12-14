@@ -36,10 +36,10 @@ function Hero() {
                     </div>
 
                     <div className="mt-10 flex flex-wrap gap-5 text-sm text-gray-900">
-                        <span className="rounded-full bg-green-200 text-sm text-green-800 font-bold px-3 py-1">HTML</span>
-                        <span className="rounded-full bg-green-200 text-sm text-green-800 font-bold px-3 py-1">CSS</span>
-                        <span className="rounded-full bg-green-200 text-sm text-green-800 font-bold px-3 py-1">JavaScript</span>
-                        <span className="rounded-full bg-green-200 text-sm text-green-800 font-bold px-3 py-1">React JS</span>
+                        <span className="rounded-full bg-green-100 text-sm text-green-800 font-bold border border-green-900 px-3 py-1">HTML</span>
+                        <span className="rounded-full bg-green-100 text-sm text-green-800 font-bold border border-green-900  px-3 py-1">CSS</span>
+                        <span className="rounded-full bg-green-100 text-sm text-green-800 font-bold border border-green-900  px-3 py-1">JavaScript</span>
+                        <span className="rounded-full bg-green-100 text-sm text-green-800 font-bold border border-green-900  px-3 py-1">React JS</span>
                     </div>
                 </div>
 
