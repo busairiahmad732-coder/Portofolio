@@ -8,7 +8,7 @@ function Projects() {
 
   const kategori = ["Semua", "Website", "Aplikasi"];
 
-  const hasilFilter = Project.filter((project) => 
+  const hasilFilter = Project.filter((project) =>
     filter === "Semua" || project.kategori === filter,
   );
 
@@ -183,6 +183,22 @@ function Projects() {
                 >
                   <span className="bg-green-300 px-3 py-1 text-sm font-semibold rounded-lg border border-green-900 hover:bg-green-700 hover:text-white hover:ring-2 hover:ring-green-700 hover:border-white">
                     Source Code ↗
+                  </span>
+                </a>
+                <a
+                  href={projectAktif.demo || undefined}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={(e) => {
+                    if (!projectAktif.demo) e.preventDefault();
+                  }}
+                  className={`w-fit ${projectAktif.demo
+                      ? "cursor-pointer"
+                      : "cursor-not-allowed pointer-events-none opacity-50"
+                    }`}
+                >
+                  <span className="inline-block rounded-lg border border-green-900 bg-green-300 px-3 py-1 text-sm font-semibold hover:bg-green-700 hover:text-white">
+                    Kunjungi website →
                   </span>
                 </a>
               </div>
