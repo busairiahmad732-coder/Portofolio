@@ -60,8 +60,8 @@ export const Project = [
         nama: "Asesmen React JS",
         kategori: "Aplikasi",
         teknologi: ["React JS", "Tailwind CSS"],
-        deskripsi: 
-        "Website ini berisi hasil pembelajaran saya di react JS dengan menggabungkannya dalam bentuk beberapa folder sesuai dengan tahapan pada Learning plan React JS nya.",
+        deskripsi:
+            "Website ini berisi hasil pembelajaran saya di react JS dengan menggabungkannya dalam bentuk beberapa folder sesuai dengan tahapan pada Learning plan React JS nya.",
         fitur: [
             "File ProfilSiswa.jsx menunjukkan adanya komponen profil siswa",
             "Folder react-dasar_&_route menunjukkan materi dasar React dan pengaturan navigasi antarhalaman",
@@ -77,10 +77,10 @@ export const Project = [
     },
     {
         nama: "Asesmen Next.js",
-        kategori: "Website",
+        kategori: "Aplikasi",
         teknologi: ["Next.JS", "React JS", "Tailwind CSS"],
-        deskripsi: 
-        "Website iniberisi hasil pembelajarsn saya di next.js dengan",
+        deskripsi:
+            "Website iniberisi hasil pembelajarsn saya di next.js dengan",
         fitur: [
             "Menampilkan sambutan, deskripsi singkat website, dan tombol Lihat Profil.",
             "Menampilkan informasi siswa, meliputi nama, kelas, jurusan, sekolah, dan minat.",
@@ -97,5 +97,31 @@ export const Project = [
         unggulan: false,
         github: "https://github.com/busairiahmad732-coder/asesmen-nextjs",
         demo: "",
+    },
+    {
+        nama: "Management Siswa",
+        kategori: "Website",
+        teknologi: ["React JS", "Tailwind CSS", "Axios", "React Router"],
+        deskripsi:
+            "Website untuk mengelola data siswa yang dilengkapi dengan fitur pencarian, filter, pengurutan, dan pagination serta terintegrasi dengan REST API.",
+        fitur: [
+            "Menampilkan ringkasan jumlah total siswa dan total kelas pada halaman Dashboard.",
+            "Menampilkan daftar data siswa yang berisi NIS, nama, dan kelas.",
+            "Menambahkan data siswa baru melalui form dengan validasi.",
+            "Mengedit data siswa yang sudah tersimpan.",
+            "Menghapus data siswa dari daftar.",
+            "Mencari data siswa berdasarkan nama atau NIS menggunakan fitur Search.",
+            "Menyaring data siswa berdasarkan kelas menggunakan fitur Filter.",
+            "Mengurutkan nama siswa secara alfabetis dari A-Z atau Z-A menggunakan fitur Sorting.",
+            "Membagi tampilan data siswa menjadi beberapa halaman menggunakan Pagination dengan batas 10 data per halaman.",
+            "Menampilkan notifikasi ketika proses penambahan, pengubahan, atau penghapusan data berhasil maupun gagal.",
+            "Mengambil dan mengelola data siswa melalui REST API menggunakan Axios.",
+            "Menyediakan sidebar yang dapat diperbesar dan diperkecil untuk memudahkan navigasi.",
+            "Menyediakan tampilan responsif yang menyesuaikan ukuran layar desktop dan perangkat mobile.",
+        ],
+        gambar: "/managemen-siswa.png",
+        unggulan: false,
+        github: "https://github.com/busairiahmad732-coder/management-siswa",
+        demo: "https://management-siswa-8o3z.vercel.app/",
     },
 ]
