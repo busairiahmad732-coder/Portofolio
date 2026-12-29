@@ -26,7 +26,7 @@ function Navbar() {
                     <img
                         src="ab.png"
                         alt="Logo Ahmad Busairi"
-                        className="h-10 w-10 object-contain sm:h-12 sm:w-12"
+                        className="h-10 w-10 object-contain sm:h-12 sm:w-12 rounded-xl"
                     />
 
                     <div className="hidden sm:block">
