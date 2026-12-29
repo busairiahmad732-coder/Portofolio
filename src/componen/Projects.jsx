@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Project } from "../data/project";
 import ProjectCard from "./ProjectCard";
+import { StaggerContainer, StaggerItem } from "../Stagger";
 
 function Projects() {
   const [filter, setFilter] = useState("Semua");
@@ -13,7 +14,7 @@ function Projects() {
   );
 
   return (
-    <section id="proyek" className="scroll-mt-20 px-6 py-24">
+    <section id="proyek" className="bg-gray-50 scroll-mt-20 px-6 py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div>
@@ -47,58 +48,63 @@ function Projects() {
           </div>
         </div>
 
-        <div className="mb-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
-          {hasilFilter.map((project) => (
-            <ProjectCard
-              key={project.nama}
-              project={project}
-              onDetail={setProjectAktif}
-            />
-          ))}
-        </div>
-
-        <div className="rounded-3xl bg-green-900 p-8 text-white sm:p-12">
-          <p className="text-sm font-semibold uppercase tracking-widest text-green-300">
-            Proyek Unggulan
-          </p>
-
-          <h3 className="mt-3 text-3xl font-bold">
-            Wisata Alam Banyuwangi
-          </h3>
-
-          <p className="mt-4 max-w-2xl leading-7 text-green-100">
-            Website eksplorasi destinasi wisata alam Banyuwangi
-            yang menampilkan kategori air terjun, danau, hutan,
-            pantai, pegunungan, dan savana.
-          </p>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href={Project[0].demo}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-lg bg-white px-5 py-3 font-semibold text-green-900 transition hover:bg-green-100"
-            >
-              Lihat Website ↗
-            </a>
-
-            <a
-              href={Project[0].github}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-lg border border-green-300 px-5 py-3 font-semibold text-white transition hover:bg-green-800"
-            >
-              Source Code ↗
-            </a>
-
-            <button
-              onClick={() => setProjectAktif(Project[0])}
-              className="rounded-lg border border-green-300 px-5 py-3 font-semibold text-white transition hover:bg-green-800"
-            >
-              Detail Proyek
-            </button>
+        <StaggerContainer amount={0.05}>
+          <div className="mb-10 grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+            {hasilFilter.map((project) => (
+              <StaggerItem key={project.nama}>
+                <ProjectCard
+                  project={project}
+                  onDetail={setProjectAktif}
+                />
+              </StaggerItem>
+            ))}
           </div>
-        </div>
+        </StaggerContainer>
+
+        <StaggerContainer amount={0.05}>
+          <StaggerItem>
+            <div className="rounded-3xl bg-green-900 p-8 text-white sm:p-12">
+              <p className="text-sm font-semibold uppercase tracking-widest text-green-300">
+                Proyek Unggulan
+              </p>
+
+              <h3 className="mt-3 text-3xl font-bold">
+                {Project[2].nama}
+              </h3>
+
+              <p className="mt-4 max-w-2xl leading-7 text-green-100">
+                {Project[2].deskripsi}
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href={Project[2].demo}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-lg bg-white px-5 py-3 font-semibold text-green-900 transition hover:bg-green-100"
+                >
+                  Lihat Website ↗
+                </a>
+
+                <a
+                  href={Project[2].github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-lg border border-green-300 px-5 py-3 font-semibold text-white transition hover:bg-green-800"
+                >
+                  Source Code ↗
+                </a>
+
+                <button
+                  onClick={() => setProjectAktif(Project[2])}
+                  className="rounded-lg border border-green-300 px-5 py-3 font-semibold text-white transition hover:bg-green-800"
+                >
+                  Detail Proyek
+                </button>
+              </div>
+            </div>
+          </StaggerItem>
+        </StaggerContainer>
 
         {/* pop up */}
         {projectAktif && (
@@ -193,8 +199,8 @@ function Projects() {
                     if (!projectAktif.demo) e.preventDefault();
                   }}
                   className={`w-fit ${projectAktif.demo
-                      ? "cursor-pointer"
-                      : "cursor-not-allowed pointer-events-none opacity-50"
+                    ? "cursor-pointer"
+                    : "cursor-not-allowed pointer-events-none opacity-50"
                     }`}
                 >
                   <span className="inline-block rounded-lg border border-green-900 bg-green-300 px-3 py-1 text-sm font-semibold hover:bg-green-700 hover:text-white">

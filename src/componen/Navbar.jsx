@@ -18,9 +18,17 @@ function Navbar() {
                 <div className="mx-auto flex items-center justify-between px-6 py-4">
                     <a
                         href="#beranda"
-                        className="text-2xl font-bold text-green-500 hover:text-green-800"
+                        className="flex items-center justify-center gap-3"
                     >
-                        AHMAD BUSAIRI
+                        <img src="ab.png" alt="logo" className="h-12 w-12" />
+                        <div className="hidden md:block">
+                            <h2 className="text-xl font-bold w-full text-green-900 hover:text-green-800">
+                                Ahmad Busairi
+                            </h2>
+                            <p className="text-sm text-green-700">
+                                Portofolio
+                            </p>
+                        </div>
                     </a>
 
                     {/* membuat navigasi yang tampil pada web */}

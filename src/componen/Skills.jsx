@@ -1,8 +1,9 @@
 import { skills } from "../data/Skills"
+import { StaggerContainer, StaggerItem } from "../Stagger";
 
 function Skill() {
     return (
-        <main id="keahlian" className="bg-gray-50 px-6 py-24">
+        <main id="keahlian" className="bg-white px-6 py-24">
             <div className="mx-auto max-w-7xl">
                 <div className="mx-auto max-w-2xl">
                     <p className="mb-3 font-semibold uppercase tracking-widest text-green-700">
@@ -20,9 +21,10 @@ function Skill() {
                 </div>
 
                 {/* membuat array untuk data skill */}
-                <div className="mt-3 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <StaggerContainer>
+                    <div className="mt-3 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                     {skills.map((skill, index) => (
-                        <div
+                        <StaggerItem
                             key={skill.nama}
                             className="rounded-2xl border border-gray-200 bg-white p-6 transition duration-500 hover:-translate-y-2 hover:border-green-300 hover:shadow-lg hover:shadow-green-300"
                         >
@@ -38,9 +40,10 @@ function Skill() {
                             <p className="mt-5 inline-block rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-gray-600">
                                 {skill.level}
                             </p>
-                        </div>
+                        </StaggerItem>
                     ))}
                 </div>
+                </StaggerContainer>
             </div>
         </main>
     )

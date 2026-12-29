@@ -6,7 +6,7 @@ import Projects from "./componen/Projects";
 import Skill from "./componen/Skills";
 import Navbar from "./componen/Navbar";
 import Footer from "./componen/Footer";
-import { Routes, Route } from "react-router-dom";
+import Reveal from "./Reveal";
 
 function App() {
     return (
@@ -14,26 +14,34 @@ function App() {
             <Navbar />
 
             <main>
-                <Hero />
-                <About />
-                <Skill />
-                <Projects />
-                <Experience />
-                <Contact />
-            </main>
+                <Reveal delay={0.1}>
+                    <Hero />
+                </Reveal>
 
-            {/* <Routes>
-                <Route path="/beranda" element={<Hero />} />
-                <Route path="/tentang" element={<About />} />
-                <Route path="/keahlian" element={<Skill />} />
-                <Route path="/proyek" element={<Projects />} />
-                <Route path="/pengalaman" element={<Experience />} />
-                <Route path="/kontak" element={<Contact />} />
-            </Routes> */}
+                <Reveal>
+                    <About />
+                </Reveal>
+
+                <Reveal delay={0.1}>
+                    <Skill />
+                </Reveal>
+
+                <Reveal delay={0.1}>
+                    <Projects />
+                </Reveal>
+
+                <Reveal delay={0.1}>
+                    <Experience />
+                </Reveal>
+
+                <Reveal delay={0.1}>
+                    <Contact />
+                </Reveal>
+            </main>
 
             <Footer />
         </>
-    )
+    );
 }
 
-export default App
+export default App;
