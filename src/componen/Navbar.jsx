@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useState } from "react";
 
 function Navbar() {
     const [menuBuka, setMenuBuka] = useState(false);
@@ -13,64 +13,81 @@ function Navbar() {
     ];
 
     return (
-        <main>
-            <nav className="fixed top-0 z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur">
-                <div className="mx-auto flex items-center justify-between px-6 py-4">
-                    <a
-                        href="#beranda"
-                        className="flex items-center justify-center gap-3"
-                    >
-                        <img src="ab.png" alt="logo" className="h-12 w-12" />
-                        <div className="hidden md:block">
-                            <h2 className="text-xl font-bold w-full text-green-900 hover:text-green-800">
-                                Ahmad Busairi
-                            </h2>
-                            <p className="text-sm text-green-700">
-                                Portofolio
-                            </p>
-                        </div>
-                    </a>
+        <nav className="fixed top-0 left-0 z-50 w-full max-w-full overflow-x-clip border-b border-gray-200 bg-white/95 shadow-sm backdrop-blur-md">
 
-                    {/* membuat navigasi yang tampil pada web */}
-                    <div className="hidden items-center gap-3 md:flex">
-                        {menu.map(([nama, link]) => (
-                            <a
-                                key={link}
-                                href={link}
-                                className="text-sm text-medium text-gray-600 transition hover:text-green-600"
-                            >
-                                {nama}
-                            </a>
-                        ))}
+            <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-3 sm:px-6 sm:py-4">
+
+                {/* LOGO */}
+                <a
+                    href="#beranda"
+                    onClick={() => setMenuBuka(false)}
+                    className="flex shrink-0 items-center gap-2 sm:gap-3"
+                >
+                    <img
+                        src="ab.png"
+                        alt="Logo Ahmad Busairi"
+                        className="h-10 w-10 object-contain sm:h-12 sm:w-12"
+                    />
+
+                    <div className="hidden sm:block">
+                        <h2 className="text-lg font-bold text-green-900 transition hover:text-green-700 sm:text-xl">
+                            Ahmad Busairi
+                        </h2>
+                        <p className="text-sm text-green-700">
+                            Portofolio
+                        </p>
                     </div>
-                    <button
-                        onClick={() => setMenuBuka(!menuBuka)}
-                        className="text-2xl text-gray-700 md:hidden"
-                        aria-label="Buka menu navigasi"
-                        aria-expanded={menuBuka}
-                    >
-                        {menuBuka ? "✖" : "☰"}
-                    </button>
+                </a>
+
+                {/* MENU DESKTOP */}
+                <div className="hidden items-center gap-4 lg:flex xl:gap-6">
+                    {menu.map(([nama, link]) => (
+                        <a
+                            key={link}
+                            href={link}
+                            className="whitespace-nowrap text-sm font-medium text-gray-600 transition hover:text-green-700"
+                        >
+                            {nama}
+                        </a>
+                    ))}
                 </div>
 
-                {/* list menu navbar pada layar mobile */}
-                {menuBuka && (
-                    <div className="flex flex-col gap-4 border-t border-gray-200 bg-white px-6 py-5 md:hidden">
-                        {menu.map(([nama, link]) => (
-                            <a
-                                key={link}
-                                href={link}
-                                onClick={() => setMenuBuka(false)}
-                                className="text-sm font-medium text-gray-600 hover:text-gray-700"
-                            >
-                                {nama}
-                            </a>
-                        ))}
-                    </div>
-                )}
-            </nav>
-        </main>
-    );
-};
+                {/* TOMBOL MENU MOBILE */}
+                <button
+                    type="button"
+                    onClick={() => setMenuBuka(!menuBuka)}
+                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-2xl text-green-900 transition hover:bg-green-50 lg:hidden"
+                    aria-label={menuBuka ? "Tutup menu navigasi" : "Buka menu navigasi"}
+                    aria-expanded={menuBuka}
+                    aria-controls="mobile-menu"
+                >
+                    {menuBuka ? "✕" : "☰"}
+                </button>
+            </div>
 
-export default Navbar
+            {/* MENU MOBILE */}
+            <div
+                id="mobile-menu"
+                className={`overflow-hidden border-t border-gray-200 bg-white transition-all duration-300 ease-in-out lg:hidden ${menuBuka
+                        ? "max-h-96 opacity-100"
+                        : "max-h-0 border-transparent opacity-0"
+                    }`}
+            >
+                <div className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-3 sm:px-6">
+                    {menu.map(([nama, link]) => (
+                        <a
+                            key={link}
+                            href={link}
+                            onClick={() => setMenuBuka(false)}
+                            className="rounded-lg px-4 py-3 text-sm font-medium text-gray-600 transition duration-200 hover:bg-green-50 hover:text-green-700"
+                        >
+                            {nama}
+                        </a>
+                    ))}
+                </div>
+            </div>
+        </nav>
+    );
+}
+
+export default Navbar;

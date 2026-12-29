@@ -13,7 +13,8 @@ function App() {
         <>
             <Navbar />
 
-            <main>
+            <main className="min-h-screen w-full overflow-x-clip"
+            >
                 <Reveal delay={0.1}>
                     <Hero />
                 </Reveal>
